@@ -1,0 +1,27 @@
+# =============== #
+# General         #
+# =============== #
+.DS_Store
+.vscode/
+
+# =============== #
+# Frontend (Node) #
+# =============== #
+ss-store-frontend/node_modules/
+ss-store-frontend/dist/
+ss-store-frontend/.env*
+*.log
+
+# =============== #
+# Backend (Java/Maven) #
+# =============== #
+samsung-store-api/.idea/
+samsung-store-api/target/
+samsung-store-api/mvnw
+samsung-store-api/mvnw.cmd
+samsung-store-api/.mvn/
+*.iml
+*.class
+*.jar
+*.war
+*.ear
